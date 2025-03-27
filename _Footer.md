@@ -1,0 +1,1 @@
+if it’s inaccessible to the poor it’s neither radical nor revolutionary
