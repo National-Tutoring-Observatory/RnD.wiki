@@ -7,6 +7,6 @@ Welcome to the National Tutoring Observatory RnD wiki!
 * Ken Koedinger, CMU, Co-PI
 
 # Our social media presence
-* nationaltutoringobservatory.org
-* linkedin: tutoring-observatory
-* bluesky: tutoring-observatory
+* **website**: nationaltutoringobservatory.org
+* **linkedin**: tutoring-observatory
+* **bluesky**: tutoring-observatory
