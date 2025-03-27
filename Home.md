@@ -1,4 +1,4 @@
-Welcome to the National Tutoring Observatory RnD wiki! 
+**Welcome to the National Tutoring Observatory RnD wiki! **
 
 # Team Members and their roles
 * Rene Kizilcec, Cornell, PI
